@@ -33,7 +33,7 @@ export const BODA = {
   // ---------- Recepción ----------
   recepcion: {
     lugar: 'Sede OTB La Viña',
-    hora: '18:00 h',
+    hora: '18:00 p. m.',
     referencia:
       'Abra Sacaba. Tomar trufi 8 verde o 8 rojo, lado módulo policial.',
     // Reemplaza por el enlace real de Google Maps cuando lo tengas
@@ -58,6 +58,8 @@ export const BODA = {
     googleFormUrl: '',
   },
 }
+
+
 
 
 

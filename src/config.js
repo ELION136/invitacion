@@ -9,11 +9,11 @@ export const BODA = {
 
   // Fecha del evento (zona horaria de Bolivia, UTC-04:00)
   fechaTexto: '9 de enero de 2027',
-  fechaISO: '2027-01-09T13:00:00-04:00',
+  fechaISO: '2027-01-09T12:30:00-04:00',
 
   // ---------- Padres ----------
-  padresNovia: ['Pastor León', 'Agustina Cancejo'],
-  padresNovio: ['Cesar Barrios', 'Irene Veizaga'],
+  padresNovia: ['Pastor León Mundocorre', 'Agustina Cancejo Fernández'],
+  padresNovio: ['Cesar Barios Alvarez', 'Irene Veizaga Camacho'],
 
   // ---------- Padrinos ----------
   padrinosReligion: ['Genuario León', 'Beatriz Condori'],
@@ -22,8 +22,8 @@ export const BODA = {
   // ---------- Ceremonia ----------
   ceremonia: {
     fecha: '9 de enero de 2027',
-    hora: '13:00 h',
-    lugar: 'Iglesia Evangélica Bautista ADONAI',
+    hora: '12:30 p. m.',
+    lugar: 'Iglesia Evangélica ‘Bautista Adonai’',
     ubicacion: 'Sacaba - Abra',
     // Reemplaza por el enlace real de Google Maps cuando lo tengas
     mapsUrl:
@@ -33,8 +33,9 @@ export const BODA = {
   // ---------- Recepción ----------
   recepcion: {
     lugar: 'Sede OTB La Viña',
+    hora: '18:00 h',
     referencia:
-      'Ubicado en la OTB La Viña, Abra Sacaba, tomar trufi 8 verde o 8 rojo, lado módulo policial.',
+      'Abra Sacaba. Tomar trufi 8 verde o 8 rojo, lado módulo policial.',
     // Reemplaza por el enlace real de Google Maps cuando lo tengas
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=OTB+La+Vi%C3%B1a+Abra+Sacaba+Cochabamba',
@@ -45,16 +46,19 @@ export const BODA = {
     titulo: 'Sin principio ni final',
     artista: 'Abel Pintos',
     // Coloca tu archivo en /public/musica/ con este nombre (o cambia la ruta)
-    archivo: './musica/sin-principio-ni-final.mp3',
+    archivo: './musica/musica-invitacion.mp3',
   },
 
   // ---------- Confirmación de asistencia ----------
   confirmacion: {
     // Número de WhatsApp con código de país y sin "+" ni espacios. Ej.: '59170000000'
     // Si lo dejas vacío, WhatsApp abre la lista para elegir el contacto.
-    whatsapp: '',
+    whatsapp: '59168468954',
     // Alternativa: pega aquí el enlace de un Google Form y se usará en lugar de WhatsApp
     googleFormUrl: '',
   },
 }
+
+
+
 

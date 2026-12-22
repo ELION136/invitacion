@@ -4,15 +4,10 @@ import { readFileSync } from 'node:fs'
 
 export default defineConfig(({ mode }) => {
   const env = { ...loadEnv(mode, process.cwd(), ''), ...process.env }
-  // Vercel supplies its production domain during the build. VITE_SITE_URL
-  // optionally pins a custom domain, including builds outside Vercel.
-  const domain = env.VITE_SITE_URL || env.VERCEL_PROJECT_PRODUCTION_URL || env.VERCEL_URL
-  if (env.VERCEL && !domain) {
-    throw new Error('Configura VITE_SITE_URL con la URL pública de la invitación o habilita las variables de sistema de Vercel.')
-  }
-  const origin = domain
-    ? new URL(/^https?:\/\//i.test(domain) ? domain : `https://${domain}`).origin
-    : 'http://localhost:5173'
+  // Official invitation URL confirmed by the couple. Keep sharing links
+  // consistent even when the repository is deployed to another Vercel project.
+  const domain = env.VITE_SITE_URL || 'https://invitacion-gamma-ten.vercel.app'
+  const origin = new URL(/^https?:\/\//i.test(domain) ? domain : `https://${domain}`).origin
   const cover = readFileSync(new URL('./public/portada-oliver-beatriz.png', import.meta.url))
   const width = cover.readUInt32BE(16)
   const height = cover.readUInt32BE(20)
